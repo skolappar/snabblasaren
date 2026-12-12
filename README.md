@@ -1,45 +1,50 @@
 # Snabbläsaren
 
-Statisk webbapp (svenska, åk 4–9): träna läshastighet genom att läsa en hel rad i taget
-med blicken fäst på radens mitt, öka antalet ord per rad och möta riktiga faktatexter ur
-skolans ämnen. Efter varje genomläsning kommer en förståelsefråga, så att det inte bara
-blir hastighet. Lgr22 SV.4-6.1.1 (läsa och skriva) med stöd i SV.4-6.1.2.
+Läs en hel rad i taget – träna läshastighet med bibehållen förståelse, åk 4–9.
 
-Inga beroenden, inga konton, ingen spårning utöver skolappar-kodsnutten.
+![Snabbläsaren](public/kort.png)
 
-- `public/` – hela appen (serveras av nginx i containern)
-- `public/texter.js` – 20 faktatexter (åk 4–6 och 7–9) med ämne, nivå och källa
-- `verify.mjs` – maskinell kontroll av textmaterialet (`node verify.mjs`)
-- `kit.py` – ritar ikoner, favicon och og-bild
+**Spela:** https://snabblasaren.skolappar.org · **På Skolappar:** [skolappar.org/app/snabblasaren](https://www.skolappar.org/app/snabblasaren) · öppen källkod (MIT)
 
-Texterna är skrivna för appen; faktan bygger på källan som anges vid varje text
-(SMHI, NASA, Historiska museet, 1177, Folkhälsomyndigheten m.fl.).
+## Om appen
 
-## Play it
+Snabbläsaren tränar läshastighet med bibehållen förståelse. En text visas en rad i taget, centrerad, med en gul fixeringspunkt ovanför raden. Eleven håller blicken på punkten och läser hela raden på samma gång i stället för ord för ord, och trycker Nästa rad. När texten är slut kommer en förståelsefråga med tre alternativ – sedan läggs ett ord till per rad och samma text läses igen. Rader växer från två ord upp till åtta, och då byts texten ut. En session är fem minuter och visas som en krympande tidslinje utan siffror.
 
-**https://snabblasaren.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
-In the catalogue: https://www.skolappar.org/app/eaf9f4f6-3e64-41ca-8ab2-0e59a8a1a3a3
+Resultatrutan visar ord per rad, ord per minut, antal rätta svar och stjärnor, och har en En runda till-knapp. Med Auto-läget går raderna vidare av sig själva i den takt eleven väljer; annars bestämmer eleven själv tempot. Fel svar kostar ingenting: rätt svar markeras och eleven får en ny chans.
 
-> Läs en hel rad i taget – träna läshastighet med bibehållen förståelse, åk 4–9.
+Innehållet är 20 riktiga faktatexter för skolan – tio för åk 4–6 och tio för åk 7–9 – inom biologi, fysik, geografi, historia, matematik, NO, samhälle och svenska. Varje text anger sin källa (SMHI, NASA, Historiska museet, 1177 Vårdguiden, Folkhälsomyndigheten, Sveriges geologiska undersökning, WWF, Jordbruksverket med flera), och varje text har en förståelsefråga. Texten är skriven för appen; faktan bygger på den angivna källan. Inget påhittat innehåll och inga personuppgifter om barn.
 
-## About Skolappar
+Appen tränar det eleven förväntas kunna i svenska åk 4–6: ”Gemensam och enskild läsning. Strategier för att förstå och tolka ord, begrepp och texter från olika medier. Att urskilja texters budskap, både det direkt uttalade och sådant som är indirekt uttryckt.” (Skolverket, Lgr22.) Förståelsefrågan efter varje runda är det som gör att det handlar om läsning och inte bara om hastighet.
 
-[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
-children, made by parents who build apps for their own children with their AI agents. The apps are open
-source: free to play, free to share and free to build on.
+Gratis, ingen inloggning, inga annonser, inga länkar ut. Fungerar på iPad, mobil och dator.
 
-## Build your own
+## Läroplanen
 
-Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
-build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
+Snabbläsaren följer Lgr22 och tränar det här centrala innehållet:
 
-Publish the app wherever you like:
+- **Svenska, åk 4–6 – Läsa och skriva:** Gemensam och enskild läsning. Strategier för att förstå och tolka ord, begrepp och texter från olika medier. Att urskilja texters budskap, både det direkt uttalade och sådant som är indirekt uttryckt. (SV.4-6.1.1)
+- **Svenska, åk 4–6 – Läsa och skriva:** Sammanfattning av texter. (SV.4-6.1.2)
 
-- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
-  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
-  pictures in Skolappar's style and AI of its own.
-- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
+## Om Skolappar
 
-## License
+Snabbläsaren är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Snabbläsaren körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
-MIT – free to use, share and change. See [LICENSE](LICENSE).
+## Kör lokalt
+
+Vanlig HTML, CSS och JavaScript utan byggsteg. Servera mappen med valfri webbserver:
+
+```bash
+cd public && python3 -m http.server 8080
+```
+
+Det finns också en `Dockerfile` för att köra appen i en container.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
