@@ -17,7 +17,7 @@ window.TEXTER = [
   {
     id: "vasaskeppet", titel: "Vasaskeppet", amne: "Historia", niva: 1,
     kalla: "Vasamuseet",
-    text: "Vasaskeppet byggdes på 1620-talet på order av kung Gustav II Adolf. Det skulle bli ett av Sveriges största krigsfartyg. Skeppet var rikt utsmyckat med skulpturer och färger. Den 10 augusti 1628 seglade Vasa ut på sin första resa i Stockholm. Efter bara några hundra meter kantrade skeppet i en vindstöt och sjönk. Vraket stod på botten i över trehundra år. År 1961 bärgades Vasa, och det var förvånansvärt väl bevarat. Nu finns skeppet på Vasamuseet i Stockholm, och miljoner besökare ser det varje år. Forskare menar att skeppet var för högt och för smalt, med för många kanoner i förhållande till sin bredd.",
+    text: "Vasaskeppet byggdes på 1620-talet på order av kung Gustav II Adolf. Det skulle bli ett av Sveriges största krigsfartyg. Skeppet var rikt utsmyckat med skulpturer och färger. Den 10 augusti 1628 seglade Vasa ut på sin första resa i Stockholm. Efter bara drygt en kilometer kantrade skeppet i en vindstöt och sjönk. Vraket stod på botten i över trehundra år. År 1961 bärgades Vasa, och det var förvånansvärt väl bevarat. Nu finns skeppet på Vasamuseet i Stockholm, och miljoner besökare ser det varje år. Forskare menar att skeppet var för högt och för smalt, med för många kanoner i förhållande till sin bredd.",
     fraga: { q: "Varför sjönk Vasa på sin första resa?", alt: ["Skeppet var för smalt och rankt för sin höjd", "Det tog eld", "Det seglade på ett grund"], ratt: 0 }
   },
   {
@@ -35,7 +35,7 @@ window.TEXTER = [
   {
     id: "fotosyntesen", titel: "Fotosyntesen", amne: "Biologi", niva: 1,
     kalla: "Naturhistoriska riksmuseet",
-    text: "Växter kan göra sin egen mat med hjälp av solljus. Det kallas fotosyntes. I bladen finns små gröna korn, klorofyll, som fångar in ljuset. Växten tar upp vatten ur marken och koldioxid ur luften. Med hjälp av ljuset bygger den socker av vattnet och koldioxiden. Samtidigt bildas syre, som växten släpper ut. Syret hamnar i luften och är det vi och djuren andas. Fotosyntesen är därför grunden för nästan allt liv på jorden. Den ger både mat och syre. Socker bildas också i frukter och frön, och blir mat åt människor och djur. Utan fotosyntes skulle det inte finnas något syre i luften och ingen mat att äta.",
+    text: "Växter kan göra sin egen mat med hjälp av solljus. Det kallas fotosyntes. I bladen finns små gröna korn med ämnet klorofyll, som fångar in ljuset. Växten tar upp vatten ur marken och koldioxid ur luften. Med hjälp av ljuset bygger den socker av vattnet och koldioxiden. Samtidigt bildas syre, som växten släpper ut. Syret hamnar i luften och är det vi och djuren andas. Fotosyntesen är därför grunden för nästan allt liv på jorden. Den ger både mat och syre. Socker bildas också i frukter och frön, och blir mat åt människor och djur. Utan fotosyntes skulle det inte finnas något syre i luften och ingen mat att äta.",
     fraga: { q: "Vad bildas när växten gör fotosyntes?", alt: ["Socker och syre", "Bara vatten", "Koldioxid och kväve"], ratt: 0 }
   },
   {
@@ -95,13 +95,13 @@ window.TEXTER = [
   {
     id: "antibiotika", titel: "Antibiotika", amne: "Biologi", niva: 2,
     kalla: "Folkhälsomyndigheten",
-    text: "Antibiotika är läkemedel som dödar bakterier eller hindrar dem från att växa. Penicillin var det första antibiotikumet och upptäcktes av Alexander Fleming år 1928. Innan dess kunde en enkel infektion bli livsfarlig. Antibiotika hjälper bara mot bakterier, inte mot virus. Därför hjälper de inte mot vanliga förkylningar. När man använder antibiotika för mycket kan bakterierna lära sig att stå emot läkemedlet. Då sägs bakterierna vara resistenta. Resistens är ett växande problem i världen, och därför ska antibiotika bara användas när det verkligen behövs. Man ska alltid följa läkarens ordning och ta hela kuren. Så håller vi antibiotikan användbar även i framtiden.",
+    text: "Antibiotika är läkemedel som dödar bakterier eller hindrar dem från att växa. Penicillin var det första antibiotikumet och upptäcktes av Alexander Fleming år 1928. Innan dess kunde en enkel infektion bli livsfarlig. Antibiotika hjälper bara mot bakterier, inte mot virus. Därför hjälper de inte mot vanliga förkylningar. När man använder antibiotika för mycket kan bakterierna lära sig att stå emot läkemedlet. Då sägs bakterierna vara resistenta. Resistens är ett växande problem i världen, och därför ska antibiotika bara användas när det verkligen behövs. Man ska alltid ta medicinen så som läkaren har sagt. Så håller vi antibiotikan användbar även i framtiden.",
     fraga: { q: "Mot vad hjälper antibiotika?", alt: ["Bakterier", "Virus", "Både virus och bakterier"], ratt: 0 }
   },
   {
     id: "regnskogen", titel: "Regnskogen", amne: "Biologi", niva: 2,
     kalla: "WWF",
-    text: "Regnskogen kallas ibland jordens lungor. Där växer träden tätt och det finns otroligt många arter av växter och djur. Amazonas regnskog i Sydamerika är den största. I en enda hektar kan det finnas fler trädarter än i hela Sverige. Regnskogen är varm och fuktig och får mycket regn nästan varje dag. Träden suger upp vatten och släpper ut fukt som bildar nya moln. Därför påverkar regnskogen vädret långt bort. Många mediciner kommer från växter som bara finns i regnskogen. Tyvärr huggs stora områden ner för att ge plats åt betesmark och odlingar. När skogen försvinner drabbas både djuren och klimatet. Att skydda regnskogen är därför viktigt för hela världen.",
+    text: "Regnskogen kallas ibland jordens lungor. Där växer träden tätt och det finns otroligt många arter av växter och djur. Träden tar upp koldioxid och släpper ut syre. Amazonas regnskog i Sydamerika är den största. I en enda hektar kan det finnas fler trädarter än i hela Sverige. Regnskogen är varm och fuktig och får mycket regn nästan varje dag. Träden suger upp vatten och släpper ut fukt som bildar nya moln. Därför påverkar regnskogen vädret långt bort. Många mediciner kommer från växter som bara finns i regnskogen. Tyvärr huggs stora områden ner för att ge plats åt betesmark och odlingar. När skogen försvinner drabbas både djuren och klimatet. Att skydda regnskogen är därför viktigt för hela världen.",
     fraga: { q: "Varför kallas regnskogen jordens lungor?", alt: ["Den ger syre och påverkar vädret", "Den är alltid kall", "Den består av lungceller"], ratt: 0 }
   },
   {
